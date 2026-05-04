@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.label {
+  font-size: 12px; /* body-sm */
+  color: var(--on-surface-variant); /* Neutral Gray */
+}
+
+.input {
+  background-color: var(--surface-container-lowest); /* White */
+  border: 1px solid #D1D5DB; /* Light gray border */
+  border-radius: var(--radius-default);
+  padding: 8px 12px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--on-surface);
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--primary-container); /* Primary Deep Blue */
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.2); /* 3px soft outer glow */
+}

@@ -1,0 +1,33 @@
+.card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--radius-default);
+  border: 1px solid var(--outline-variant);
+  box-shadow: var(--shadow-medium);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: 1px solid var(--outline-variant);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0;
+}
+
+.action {
+  /* For filters or buttons */
+}
+
+.content {
+  padding: var(--spacing-lg);
+  flex: 1;
+}
